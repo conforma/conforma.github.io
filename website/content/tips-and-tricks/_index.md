@@ -70,7 +70,7 @@ The Conforma organization maintains several repositories that contain utility sc
 - [Hacks Repository](#hacks-repository)
 - [Infra-Deployments-CI Repository](#infra-deployments-ci-repository)
 - [Policy Repository](#policy-repository)
-- [Review-Rot Repository](#review-rot-repository)
+- [PTAL Repository](#ptal-repository)
 - [Tekton-Catalog Repository](#tekton-catalog-repository)
 
 ### Reference Sections
@@ -916,25 +916,12 @@ The Policy repository contains the core policy rules written in Rego that define
 
 <div class="repository-section">
 
-## Review-Rot Repository
+## PTAL Repository
 
-**Repository**: [conforma/review-rot](https://github.com/conforma/review-rot)  
-**Purpose**: Generates review-rot page for the Conforma team
+**Repository**: [conforma/ptal](https://github.com/conforma/ptal)\
+**Purpose**: Generates PTAL dashboard for the Conforma team
 
 This repository generates automated reports about pull request review status across Conforma repositories.
-
-### Scripts in `/hacks` directory:
-
-<div class="script-section script-section-dark">
-
-<a id="maintenance-helpersh"></a>**`maintenance-helper.sh`**[🔗](https://github.com/conforma/review-rot/blob/main/hacks/maintenance-helper.sh)
-
-**Purpose**:
-- Assists with repository maintenance tasks
-- Automates routine maintenance operations
-- Helps with bulk repository updates
-
-</div>
 
 </div>
 
@@ -1035,7 +1022,7 @@ ec validate image --file-path cli.json --policy staging/policy
 | 🧪 **Testing & Demo** | Run tests and demonstrations | <ul><li><code><a href="#demosh">demo.sh</a></code></li><li><code><a href="#demo-vsa-generationsh">demo-vsa-generation.sh</a></code></li></ul> |
 | 🚀 **Build & Release** | Build and release components | <ul><li><code><a href="#cut-releasesh">cut-release.sh</a></code></li><li><code><a href="#derive-versionsh">derive-version.sh</a></code></li><li><code><a href="#rebuildsh">rebuild.sh</a></code></li></ul> |
 | 🏭 **Infrastructure** | Manage deployments and infrastructure | <ul><li><code><a href="#update-infra-deploymentssh">update-infra-deployments.sh</a></code></li><li><code><a href="#update-build-definitionssh">update-build-definitions.sh</a></code></li></ul> |
-| 🧹 **Maintenance** | Routine maintenance and updates | <ul><li><code><a href="#prune_quay_tagssh">prune_quay_tags.sh</a></code></li><li><code><a href="#maintenance-helpersh">maintenance-helper.sh</a></code></li><li><code><a href="#refresh-examplessh">refresh-examples.sh</a></code></li></ul> |
+| 🧹 **Maintenance** | Routine maintenance and updates | <ul><li><code><a href="#prune_quay_tagssh">prune_quay_tags.sh</a></code></li><li><code><a href="#refresh-examplessh">refresh-examples.sh</a></code></li></ul> |
 | 📊 **Monitoring** | Check status and versions | <ul><li><code><a href="#show-deployed-ec-policiessh">show-deployed-ec-policies.sh</a></code></li><li><code><a href="#show-latest-build-versionssh">show-latest-build-versions.sh</a></code></li></ul> |
 
 </div>
